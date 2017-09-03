@@ -2,11 +2,13 @@
 
 Code can be found here: [First Test](https://github.com/yunamarth/android/tree/master/FirstTest)
 
-![Hello World](http://student.labranet.jamk.fi/~K7710/pics/Capture1.PNG)
+![Hello World](https://github.com/yunamarth/android/blob/yunamarth-images/Capture1.PNG?raw=true)
 
-![Landscape](http://student.labranet.jamk.fi/~K7710/pics/landscape.PNG)
+![Landscape](https://github.com/yunamarth/android/blob/yunamarth-images/landscape.PNG?raw=true)
 
-![In Finnish](http://student.labranet.jamk.fi/~K7710/pics/suomi.PNG)
+![In Finnish](https://github.com/yunamarth/android/blob/yunamarth-images/suomi.PNG?raw=true)
 
-![Finnish Landscape](http://student.labranet.jamk.fi/~K7710/pics/vaakataso.PNG)
+![Finnish Landscape](https://github.com/yunamarth/android/blob/yunamarth-images/vaakataso.PNG?raw=true)
+
+![More text](https://github.com/yunamarth/android/blob/yunamarth-images/more.PNG?raw=true)
 
