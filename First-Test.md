@@ -1,6 +1,6 @@
 ### First test screenshots
 
-Code can be found here: [First Test](https://github.com/yunamarth/android/tree/master/FirstTest)
+Code can be found here: [First Test](https://github.com/yunamarth/android/tree/yunamarth-images/FirstTest/app/src/main/res)
 
 ![Hello World](https://github.com/yunamarth/android/blob/yunamarth-images/Capture1.PNG?raw=true)
 
