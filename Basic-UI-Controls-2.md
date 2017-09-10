@@ -1,6 +1,6 @@
 ### Screenshots
 
-Code here: [https://github.com/yunamarth/android/tree/master/BasicUIControls2/app/src/main](code)
+Code here: [code](https://github.com/yunamarth/android/tree/master/BasicUIControls2/app/src/main)
 
 ![Table Layout](https://github.com/yunamarth/android/blob/master/BasicUIControls2/app/src/main/tablelayout.PNG?raw=true)
 
